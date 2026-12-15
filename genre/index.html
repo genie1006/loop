@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>genre > loop</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/media.css">
+    <link rel="icon" href="../img/icon.png">
+
+</head>
+
+<body>
+    <div id="wrap">
+        <header id="header">
+            <div class="container">
+                <div class="row">
+                    <header class="header clearfix">
+                        <h1 class="logo">
+                            <a href="../index.html"><img src="./img2/logo.png" alt="loop로고이미지"></a>
+                        </h1>
+                        <nav class="nav">
+                            <ul>
+                                <li><a href="../index.html#chart">차트</a></li>
+                                <li><a href="./index.html">장르</a></li>
+                                <li><a href="../playlist/index.html">플레이리스트</a></li>
+                                <li><a href="../signal/index.html">loop 시그널</a></li>
+                                <li><a href="../awards/index.html">loop 어워드</a></li>
+                            </ul>
+                        </nav>
+                        <div class="search">
+                            <span class="sch">
+                                <input type="text" id="text" class="input_text" onkeydown="enterSearch();"
+                                    placeholder="검색">
+                            </span>
+                            <button class="sch_smit" onclick="myFun()">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+                        </div>
+                        <div class="m_nav">
+                            <span></span>
+                        </div>
+                    </header>
+                </div>
+            </div>
+        </header>
+        <div id="top">
+            <button>Top</button>
+        </div>
+        <section id="s_genre">
+            <div class="container">
+                <div class="row">
+                    <section class="s_genre">
+                        <h3><a href="#">국내 장르 음악</a></h3>
+                        <div class="gallery">
+                            <ul class="cards">
+                                <li>
+                                    <span>
+                                        <video src="./img2/aespa.mp4" muted></video>
+                                    </span>
+                                    <dl class="dl2">
+                                        <dd>aespa - LEMONADE
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                        <dd>ENHYPEN - Knife
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                        <dd>BOYNEXTDOOR - Viral
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                    </dl>
+                                </li>
+                                <li>
+                                    <span>
+                                        <video src="./img2/sg.mp4" muted></video>
+                                    </span>
+                                    <dl>
+                                        <dd>SG워너비 - Timeless
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                        <dd>성시경 - 한번 더 이별
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                        <dd>먼데이키즈 - 발자국
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                    </dl>
+                                </li>
+                                <li>
+                                    <span>
+                                        <video src="./img2/d6.mp4" muted></video>
+                                    </span>
+                                    <dl class="dl2">
+                                        <dd>DAY6 - Congratulations
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                        <dd>LUCY - 개화
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                        <dd>Dragon Pony - 모스부호
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                    </dl>
+                                </li>
+                                <li>
+                                    <span>
+                                        <video src="./img2/rc.mp4" muted></video>
+                                    </span>
+                                    <dl>
+                                        <dd>CHEEZE - 모두의 순간
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                        <dd>뜨거운 감자 - 고백
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                        <dd>롤러코스터 - 습관
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                    </dl>
+                                </li>
+
+                                <li>
+                                    <span>
+                                        <video src="./img2/kk.mp4" muted></video>
+                                    </span>
+                                    <dl>
+                                        <dd>KiiiKiii - 404
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                        <dd>NCT WISH - Color
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                        <dd>CORTIS -REDRED
+                                            <i class="fa-solid fa-circle-play"></i>
+                                        </dd>
+                                    </dl>
+                                </li>
+
+
+
+                            </ul>
+                        </div>
+                        <div class="actions">
+                            <button type="button" class="prev">
+                                <i class="fa-solid fa-angle-left"></i>
+                            </button>
+                            <button type="button" class="next">
+                                <i class="fa-solid fa-angle-right"></i>
+                            </button>
+                        </div>
+                        <div class="drag-proxy"></div>
+                    </section>
+                </div>
+            </div>
+        </section>
+        <section id="s_genre_tab">
+                <div class="container">
+                    <div class="row">
+                        <div class="tab_wrap">
+                            <article class="s_tabmenu1">
+                                <div class="tab_btn1">
+                                    <ul>
+                                        <li class="active"><a href="#">발라드</a></li>
+                                        <li><a href="#">인디</a></li>
+                                    </ul>
+                                </div>
+                                <div class="tab_cont1">
+                                    <article class="ballad">
+                                        <div class="b1 song">
+                                            <a href="#"><img src="./img2/ballade/khj.jfif" alt="발라드1">
+                                                <i class="fa-solid fa-circle-play"></i></a>
+                                            <div class="b1 txt">
+                                                <strong>그랬나봐</strong>
+                                                <p>Kim Hyung Joong 1</p>
+                                                <p>김형중</p>
+                                                <br>
+                                                <dl>
+                                                    <span>
+                                                        <p>앨범 듣기</p>
+                                                    </span>
+                                                    <span>
+                                                        <p>전곡 다운</p>
+                                                    </span>
+                                                    <audio src="./img2/khj.aac" class="audio"></audio>
+                                                </dl>
+                                            </div>
+                                        </div>
+                                        <div class="b2 song">
+                                            <a href="#"><img src="./img2/ballade/kwill.jfif" alt="발라드2">
+                                            <i class="fa-solid fa-circle-play"></i></a>
+                                            <div class="b2 txt">
+                                                <strong>Love blossom</strong>
+                                                <p>Love Blossom</p>
+                                                <p>케이윌</p>
+                                                <br>
+                                                <dl>
+                                                    <span>
+                                                        <p>앨범 듣기</p>
+                                                    </span>
+                                                    <span>
+                                                        <p>전곡 다운</p>
+                                                    </span>
+                                                    <audio src="./img2/kwill.aac" class="audio"></audio>
+                                                </dl>
+                                            </div>
+                                        </div>
+                                        <div class="b3 song">
+                                            <a href="#"><img src="./img2/ballade/davichi.jfif" alt="발라드3">
+                                            <i class="fa-solid fa-circle-play"></i></a>
+                                            <div class="b3 txt">
+                                                <strong>미워도 사랑하니까</strong>
+                                                <p>AMARANTH</p>
+                                                <p>다비치</p>
+                                                <br>
+                                                <dl>
+                                                    <span>
+                                                        <p>앨범 듣기</p>
+                                                    </span>
+                                                    <span>
+                                                        <p>전곡 다운</p>
+                                                    </span>
+                                                    <audio src="./img2/davichi.aac" class="audio"></audio>
+                                                </dl>
+                                            </div>
+                                        </div>
+                                    </article>
+                                    <article class="indi ">
+                                        <div class="i1 song">
+                                            <a href="#"><img src="./img2/indie/cheese.jpg" alt="인디1">
+                                            <i class="fa-solid fa-circle-play"></i></a>
+                                            <div class="i1 txt">
+                                                <strong>모두의 순간</strong>
+                                                <p>CHEEZE 1.5집 Plain</p>
+                                                <p>CHEEZE (치즈)</p>
+                                                <br>
+                                                <dl>
+                                                    <span>
+                                                        <p>앨범 듣기</p>
+                                                    </span>
+                                                    <span>
+                                                        <p>전곡 다운</p>
+                                                    </span>
+                                                    <audio src="./img2/chrrdr.aac" class="audio"></audio>
+                                                </dl>
+                                            </div>
+                                        </div>
+                                        <div class="i2 song">
+                                            <a href="#"><img src="./img2/indie/hotpt.jfif" alt="인디2">
+                                            <i class="fa-solid fa-circle-play"></i></a>
+                                            <div class="i2 txt">
+                                                <strong>고백</strong>
+                                                <p>시소</p>
+                                                <p>뜨거운 감자</p>
+                                                <br>
+                                                <dl>
+                                                    <span>
+                                                        <p>앨범 듣기</p>
+                                                    </span>
+                                                    <span>
+                                                        <p>전곡 다운</p>
+                                                    </span>
+                                                    <audio src="./img2/purpose.aac" class="audio"></audio>
+                                                </dl>
+                                            </div>
+                                        </div>
+                                        <div class="i3 song">
+                                            <a href="#"><img src="./img2/indie/roller.jfif" alt="인디3">
+                                            <i class="fa-solid fa-circle-play"></i></a>
+                                            <div class="i3 txt">
+                                                <strong>습관</strong>
+                                                <p>Roller Coaster</p>
+                                                <p>롤러코스터</p>
+                                                <br>
+                                                <dl>
+                                                    <span>
+                                                        <p>앨범 듣기</p>
+                                                    </span>
+                                                    <span>
+                                                        <p>전곡 다운</p>
+                                                    </span>
+                                                    <audio src="./img2/rolleraac.aac" class="audio"></audio>
+                                                </dl>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                            </article>
+                            <article class="s_tabmenu2">
+                                <div class="tab_btn2">
+                                    <ul>
+                                        <li class="active"><a href="#">밴드/록</a></li>
+                                        <li><a href="#">댄스</a></li>
+                                    </ul>
+                                    <div class="tab_cont2">
+                                        <article class="band">
+                                            <div class="bd1 song">
+                                                <a href="#"><img src="./img2/band/ft.jfif" alt="밴드1">
+                                                <i class="fa-solid fa-circle-play"></i></a>
+                                                <div class="bd1 txt">
+                                                    <strong>사랑앓이</strong>
+                                                    <p>Cheerful Sensibility</p>
+                                                    <p>FT 아일랜드</p>
+                                                    <br>
+                                                    <dl>
+                                                        <span>
+                                                            <p>앨범 듣기</p>
+                                                        </span>
+                                                        <span>
+                                                            <p>전곡 다운</p>
+                                                        </span>
+                                                        <audio src="./img2/ft.aac" class="audio"></audio>
+                                                    </dl>
+                                                </div>
+                                            </div>
+                                            <div class="bd2 song">
+                                                <a href="#"><img src="./img2/band/d6.jfif" alt="밴드2">
+                                                <i class="fa-solid fa-circle-play"></i></a>
+                                                <div class="bd2 txt">
+                                                    <strong>Congratulations</strong>
+                                                    <p>The Day</p>
+                                                    <p>DAY6</p>
+                                                    <br>
+                                                    <dl>
+                                                        <span>
+                                                            <p>앨범 듣기</p>
+                                                        </span>
+                                                        <span>
+                                                            <p>전곡 다운</p>
+                                                        </span>
+                                                        <audio src="./img2/day6.aac" class="audio"></audio>
+                                                    </dl>
+                                                </div>
+                                            </div>
+                                            <div class="bd3 song">
+                                                <a href="#"><img src="./img2/band/xd.jpg" alt="밴드3">
+                                                <i class="fa-solid fa-circle-play"></i></a>
+                                                <div class="bd3 txt">
+                                                    <strong>Voyager</strong>
+                                                    <p>DEAD AND</p>
+                                                    <p>Xdinary Heroes</p>
+                                                    <br>
+                                                    <dl>
+                                                        <span>
+                                                            <p>앨범 듣기</p>
+                                                        </span>
+                                                        <span>
+                                                            <p>전곡 다운</p>
+                                                        </span>
+                                                        <audio src="./img2/voyager.aac" class="audio"></audio>
+                                                    </dl>
+                                                </div>
+                                            </div>
+                                        </article>
+                                        <article class="dance">
+                                            <div class="d1 song">
+                                                <a href="#"><img src="./img2/dance/en.jpg" alt="댄스1">
+                                                <i class="fa-solid fa-circle-play"></i></a>
+                                                <div class="d1 txt">
+                                                    <strong>Bite Me</strong>
+                                                    <p>DARK BLOOD</p>
+                                                    <p>ENHYPEN</p>
+                                                    <br>
+                                                    <dl>
+                                                        <span>
+                                                            <p>앨범 듣기</p>
+                                                        </span>
+                                                        <span>
+                                                            <p>전곡 다운</p>
+                                                        </span>
+                                                        <audio src="./img2/en.aac" class="audio"></audio>
+                                                    </dl>
+                                                </div>
+                                            </div>
+                                            <div class="d2 song">
+                                                <a href="#"><img src="./img2/dance/kk.jpg" alt="댄스2">
+                                                <i class="fa-solid fa-circle-play"></i></a>
+                                                <div class="d2 txt">
+                                                    <strong>404</strong>
+                                                    <p>Delulu Pack</p>
+                                                    <p>KiiiKiii</p>
+                                                    <br>
+                                                    <dl>
+                                                        <span>
+                                                            <p>앨범 듣기</p>
+                                                        </span>
+                                                        <span>
+                                                            <p>전곡 다운</p>
+                                                        </span>
+                                                        <audio src="./img2/kk.aac" class="audio"></audio>
+                                                    </dl>
+                                                </div>
+                                            </div>
+                                            <div class="d3 song">
+                                                <a href="#"><img src="./img2/dance/wish.jpg" alt="댄스2">
+                                                <i class="fa-solid fa-circle-play"></i></a>
+                                                <div class="d3 txt">
+                                                    <strong>COLOR</strong>
+                                                    <p>COLOR</p>
+                                                    <p>NCT WISH</p>
+                                                    <br>
+                                                    <dl>
+                                                        <span>
+                                                            <p>앨범 듣기</p>
+                                                        </span>
+                                                        <span>
+                                                            <p>전곡 다운</p>
+                                                        </span>
+                                                        <audio src="./img2/wish.aac" class="audio"></audio>
+                                                    </dl>
+                                                </div>
+                                            </div>
+                                        </article>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <footer id="footer">
+            <div class="container">
+                <div class="row">
+                    <footer class="footer clearfix">
+                        <h2 class="f_logo"><a href="./index.html"><img src="./img2/footerlogo.png" alt="하단로고이미지"></a>
+                        </h2>
+                        <div class="f_center">
+                            <menu class="f_nav">
+                                <ul>
+                                    <li><a href="#">이용약관</a></li>
+                                    <li><a href="#">개인정보처리방침</a></li>
+                                    <li><a href="#">이메일주소무단수집거부</a></li>
+                                    <li><a href="#">제휴문의</a></li>
+                                    <li><a href="#">고객센터</a></li>
+                                </ul>
+                            </menu>
+                            <p class="f_copy">
+                                COPYRIGHTⓒLOOP MUSIC CORP. ALL RIGHTS RESERVED.
+                            </p>
+                        </div>
+                        <div class="f_sns">
+                            <a href="https://x.com/" target="_blank"><i class="fa-brands fa-square-x-twitter"></i></a>
+                            <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+                            <a href="https://www.youtube.com/" target="_blank"><i class="fa-brands fa-square-youtube"></i></a>
+                        </div>
+
+                    </footer>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/Draggable.min.js"></script>
+
+    <script>
+        
+        gsap.registerPlugin(Draggable);
+
+        const cards = gsap.utils.toArray(".cards li");
+
+        const GAP = 90;
+
+        let index = 0;
+        let isAnimating = false;
+
+        /* =========================
+         반응형 visible 범위
+        ========================= */
+        let visibleRange = 2;
+
+        function updateRange() {
+            if (window.innerWidth <= 768) {
+                visibleRange = 0; //1개
+            } else if(window.innerWidth <= 1210){
+                visibleRange = 1; //3개
+            } else {visibleRange = 2; // 5개
+                }
+            }
+        
+
+        window.addEventListener("resize", () => {
+            updateRange();
+            render();
+        });
+
+        updateRange();
+
+        /* =========================
+           위치 업데이트 함수
+        ========================= */
+        function render() {
+            const len = cards.length;
+
+            cards.forEach((card, i) => {
+                // 현재 기준 offset
+                let offset = i - index;
+
+                // 좌우 무한 느낌 (wrap)
+                if (offset > len / 2) offset -= len;
+                if (offset < -len / 2) offset += len;
+
+                const isCenter = offset === 0;
+
+                gsap.to(card, {
+                    xPercent: offset * GAP,
+                    scale: isCenter ? 1 : 0.75,
+                    opacity: Math.abs(offset) > visibleRange ? 0 : isCenter ? 1 : 0.5,
+                    zIndex: isCenter ? 10 : 1,
+                    filter: isCenter ? "blur(0px)" : "blur(2px)",
+                    duration: 0.6,
+                    ease: "power3.out"
+                });
+            });
+        }
+
+        /* =========================
+           초기 실행
+        ========================= */
+        render();
+
+        /* =========================
+           이동 함수
+        ========================= */
+        function move(dir) {
+            if (isAnimating) return;
+            isAnimating = true;
+
+            index = (index + dir + cards.length) % cards.length;
+
+            render();
+            playActiveVideo(index);
+
+            setTimeout(() => {
+                isAnimating = false;
+            }, 600);
+        }
+
+        /* =========================
+           버튼
+        ========================= */
+        document.querySelector(".next").addEventListener("click", (e) => {
+            e.preventDefault();
+            move(1);
+        });
+
+        document.querySelector(".prev").addEventListener("click", (e) => {
+            e.preventDefault();
+            move(-1);
+        });
+
+        /* =========================
+           드래그
+        ========================= */
+        let startX = 0;
+
+        Draggable.create(".drag-proxy", {
+            type: "x",
+            trigger: ".cards",
+
+            onPress() {
+                startX = this.x;
+            },
+
+            onDragEnd() {
+                const diff = this.x - startX;
+
+                if (diff < -40) move(1);
+                else if (diff > 40) move(-1);
+            }
+        });
+
+
+
+        //탭1
+
+        const tabBtn = $(".tab_btn1 > ul >li");
+        const tabCont = $(".tab_cont1 > article");
+        tabCont.hide().eq(0).show();
+        tabBtn.eq(0).addClass("active"); //글자도 active 
+
+        tabBtn.click(function () {
+            let target = $(this);
+            let index = target.index();
+            tabCont.hide().eq(index).show();
+            tabBtn.removeClass("active");
+            target.addClass("active");
+        })
+
+        $(".tab_btn1 > ul > li > a").click(function (e) {
+            e.preventDefault();
+        })
+        $(".tab_btn2 > ul > li > a").click(function (e) {
+            e.preventDefault();
+        })
+
+
+
+        //탭2
+        const tabBtn2 = $(".tab_btn2 > ul >li");
+        const tabCont2 = $(".tab_cont2 > article");
+        tabCont2.hide().eq(0).show();
+        tabBtn2.eq(0).addClass("active");
+
+        tabBtn2.click(function () {
+            let target = $(this);
+            let index = target.index();
+            tabCont2.hide().eq(index).show();
+            tabBtn2.removeClass("active");
+            target.addClass("active");
+        })
+
+        // 처음엔 모두 pause
+        document.querySelectorAll(".cards video").forEach(v => v.pause());
+
+        // 첫번째 카드 재생
+        document.querySelector(".cards li:first-child video")?.play();
+
+        // 카드 전환 시 (prev/next 버튼 클릭할 때)
+        function playActiveVideo(activeIndex) {
+            document.querySelectorAll(".cards video").forEach((v, i) => {
+                if (i === activeIndex) {
+                    v.play();
+                } else {
+                    v.pause();
+                    v.currentTime = 0; // 다음 버튼 눌렀을때 이전 영상 처음 화면으로 초기화 
+                }
+            });
+        }
+
+        // nav
+        // m_nav
+        $(".m_nav").click(function () {
+            $(".nav").toggleClass("on");
+            $(".m_nav").toggleClass("on");
+            $(".search").toggleClass("on");
+        })
+        // top
+        $("#top button").click(function () {
+            $("html, body").stop().animate({ scrollTop: 0 }, 600);
+        });
+
+        // footer
+        $(".f_nav ul li a").click(function (e) {
+            e.preventDefault();
+            alert("상업적 이용이 아닌 포트폴리오 용으로 제작되었습니다.");
+        });
+
+
+    //노래 재생 정지
+       $(".tab_wrap .fa-circle-play").click(function (e) {
+        e.preventDefault();
+    const $btn = $(this);
+    const song = $btn.closest(".song");
+    const audio = song.find(".audio")[0];
+
+    if (audio.paused) {
+        $(".audio").each(function () {
+            this.pause();
+            this.currentTime = 0;
+        });
+        audio.play();
+    } else {
+        audio.pause();
+    }
+});
+
+// 480px 이하에서는 img 클릭으로 재생/정지
+$(".song img").click(function () {
+    if ($(window).width() > 480) return; // 480 초과면 무시
+
+    const song = $(this).closest(".song");
+    const audio = song.find(".audio")[0];
+
+    if (audio.paused) {
+        $(".audio").each(function () {
+            this.pause();
+            this.currentTime = 0;
+        });
+        audio.play();
+    } else {
+        audio.pause();
+    }
+});
+
+//a버튼
+
+$(".song a").click(function (e) {
+        e.preventDefault();});
+        
+    </script>
+
+</body>
+
+</html>

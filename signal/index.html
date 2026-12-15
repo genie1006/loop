@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signal > loop</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/style_s.css">
+    <link rel="stylesheet" href="./css/media.css">
+    <link rel="icon" href="../img/icon.png">
+</head>
+
+<body>
+    <div id="wrap">
+        <header id="header">
+            <div class="container">
+                <div class="row">
+                    <header class="header clearfix">
+                        <h1 class="logo">
+                            <a href="../index.html"><img src="./img/logo.png" alt="loop로고이미지"></a>
+                        </h1>
+                        <nav class="nav">
+                            <ul>
+                                <li><a href="../index.html#chart">차트</a></li>
+                                <li><a href="../genre/index.html">장르</a></li>
+                                <li><a href="../playlist/index.html">플레이리스트</a></li>
+                                <li><a href="./index.html">loop 시그널</a></li>
+                                <li><a href="../awards/index.html">loop 어워드</a></li>
+                            </ul>
+                        </nav>
+                        <div class="search">
+                            <span class="sch">
+                                <input type="text" id="text" class="input_text" onkeydown="enterSearch();"
+                                    placeholder="검색">
+                            </span>
+                            <button class="sch_smit" onclick="myFun()">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+                        </div>
+                        <div class="m_nav">
+                            <span></span>
+                        </div>
+                    </header>
+                </div>
+            </div>
+        </header>
+        <div id="top">
+            <button>Top</button>
+        </div>
+        <section id="signal">
+            <div class="container">
+                <div class="row">
+                    <section class="signal">
+                        <h3><em>loop </em>Signal</h3>
+                        <!-- 메인 배너 -->
+                        <div class="main-banner">
+                            <div class="main-img-area">
+                                <img id="mainImg" src="" alt="">
+                                <span class="dot-badge" id="mainBadge"></span>
+                                <div class="main-info">
+                                    <span class="tag" id="mainTag"></span>
+                                    <h4 id="mainTitle"></h4>
+                                    <p id="mainDesc"></p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Swiper 썸네일 -->
+                        <div class="swiper thumb-swiper">
+                            <div class="swiper-wrapper" id="swiperWrapper"></div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+        <section id="chat">
+            <div class="container">
+                <div class="row">
+                    <section class="chat">
+                        <h3>
+                            <em>Live </em>Chat
+                        </h3>
+                        <span>함께 듣고, 함께 이야기해요.</span>
+                        <div class="ch_cont">
+                            <article>
+                                <img src="./img/chat1.jfif" alt="PLAVE_이미지">
+                                <div class="info">
+                                    <div class="ch_badge ch_live">
+                                        <img src="./img/headphone.png" alt="헤드폰_이미지">
+                                        Live
+                                    </div>
+                                    <h4 class="title">channel<span>PLAVE</span></h4>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./img/chat2.jpg" alt="황민현_이미지">
+                                <div class="info">
+                                    <div class="ch_badge ch_live">
+                                        <img src="./img/headphone.png" alt="헤드폰_이미지">
+                                        Live
+                                    </div>
+                                    <h4 class="title">channel<span>황민현</span></h4>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./img/chat3.jfif" alt="RIIZE_이미지">
+                                <div class="info">
+                                    <div class="ch_badge ch_chat">
+                                        <img src="./img/tooltip2.png" alt="말풍선_이미지">
+                                        Chat
+                                    </div>
+                                    <h4 class="title">channel<span>RIIZE</span></h4>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./img/chat4.jpg" alt="aespa_이미지">
+                                <div class="info">
+                                    <div class="ch_badge ch_chat">
+                                        <img src="./img/tooltip2.png" alt="말풍선_이미지">
+                                        Chat
+                                    </div>
+                                    <h4 class="title">channel<span>aespa</span></h4>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./img/chat5.jpg" alt="CORTIS_이미지">
+                                <div class="info">
+                                    <div class="ch_badge ch_chat">
+                                        <img src="./img/tooltip2.png" alt="말풍선_이미지">
+                                        Chat
+                                    </div>
+                                    <h4 class="title">channel<span>CORTIS</span></h4>
+                                </div>
+                            </article>
+                            <article>
+                                <img src="./img/chat6.jfif" alt="izna_이미지">
+                                <div class="info">
+                                    <div class="ch_badge ch_chat">
+                                        <img src="./img/tooltip2.png" alt="말풍선_이미지">
+                                        Chat
+                                    </div>
+                                    <h4 class="title">channel<span>izna</span></h4>
+                                </div>
+                            </article>
+                        </div>
+                        <button class="more">더 보기</button>
+                        <aside>
+                            <div class="as_info">
+                                <div class="as_badge">
+                                    <em>live </em>채팅중인 아티스트
+                                </div>
+                                <h4 class="artist">황민현</h4>
+                                <img src="./img/chat2.jpg" alt="황민현_이미지">
+                                <span class="sing">Truth</span>
+                                <div class="as_btn">
+                                    <i class="fa-solid fa-circle-play play"></i>
+                                    <i class="fa-solid fa-circle-pause pause"></i>
+                                </div>
+                                <audio src="./img/02.mp3" class="audio"></audio>
+                            </div>
+                            <div class="as_rolling">
+                                    <ul>
+                                        <li><em>복숭아달빛 </em> 무대 위 민현은 언제나 최고야.</li>
+                                        <li><em>황도정류장 </em> 오늘도 좋은 공연 기대할게!</li>
+                                        <li class="purple"><em>민현</em>이번 노래 어때?</li>
+                                        <li><em>hidden_track </em> 민현이의 노력이 빛나는 순간</li>
+                                        <li><em>달빛민현 </em> 이번 활동도 건강하게, 행복하게!</li>
+                                        <li><em>복숭아필름 </em> 황도 출석 완료🙋‍♀️</li>
+                                        <li><em>민현우체통 </em> 민현아 목소리 들으러 왔어</li>
+                                        <li><em>peachletter </em> 또 명곡 나왔네.</li>
+                                        <li><em>행복관측소 </em> 이번에도 귀를 찢어놓으셨네요.</li>
+                                        <li><em>peachmoon </em> 음색 미쳤다...✨</li>
+                                        <li class="purple"><em>민현</em>열심히 준비했으니 행복하게 들어줘</li>
+                                        <li><em>dear_mh </em> 나만 듣기 아까움</li>
+                                        <li><em>최애주의보 </em> 울지 않으려 했는데 실패.</li>
+                                        <li><em>after_mh </em> 한 곡 들으려고 켰는데 앨범 끝남.</li>
+                                        <li><em>반복재생 </em> 오늘도 반짝반짝 빛나는 하루 보내!</li>
+                                        <li><em>for_hmh </em> 데이터 다 써도 후회 없음</li>
+                                        <li><em>vinylcloud </em> 음원 사이트 서버도 감탄 중.</li>
+                                    </ul>
+                                    <input type="text" class="chat_input" placeholder="채팅에 참여하려면 로그인해주세요.">
+                            </div>
+                            <button class="close">X</button>
+                        </aside>
+                    </section>
+                </div>
+            </div>
+        </section>
+        <footer id="footer">
+            <div class="container">
+                <div class="row">
+                    <footer class="footer clearfix">
+                        <h2 class="f_logo"><a href="./index.html"><img src="./img/footerlogo.png" alt="하단로고이미지"></a>
+                        </h2>
+                        <div class="f_center">
+                            <menu class="f_nav">
+                                <ul>
+                                    <li><a href="#">이용약관</a></li>
+                                    <li><a href="#">개인정보처리방침</a></li>
+                                    <li><a href="#">이메일주소무단수집거부</a></li>
+                                    <li><a href="#">제휴문의</a></li>
+                                    <li><a href="#">고객센터</a></li>
+                                </ul>
+                            </menu>
+                            <p class="f_copy">
+                                COPYRIGHTⓒLOOP MUSIC CORP. ALL RIGHTS RESERVED.
+                            </p>
+                        </div>
+                        <div class="f_sns">
+                            <a href="https://x.com/" target="_blank"><i class="fa-brands fa-square-x-twitter"></i></a>
+                            <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+                            <a href="https://www.youtube.com/" target="_blank"><i class="fa-brands fa-square-youtube"></i></a>
+                        </div>
+                    </footer>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <script>
+        // nav
+        // m_nav
+        $(".m_nav").click(function () {
+            $(".nav").toggleClass("on");
+            $(".m_nav").toggleClass("on");
+            $(".search").toggleClass("on");
+        })
+
+        // 검색창
+        function enterSearch() {
+            if (event.keyCode == 13) {
+                myFun();
+            }
+        }
+        function myFun() {
+            let x = document.getElementById("text").value;;
+            console.log(x)
+            window.open("https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query=" + x);
+        }
+
+        // resize
+        let winW;
+        winSize();
+        function winSize() {
+            winW = $(window).width();
+            $(".nav").removeClass("on");
+            $(".search").removeClass("on");
+            $(".m_nav").removeClass("on");
+        }
+        $(window).resize(function () {
+            winSize();
+        })
+        // top
+        $("#top button").click(function () {
+            $("html, body").stop().animate({ scrollTop: 0 }, 600);
+        });
+
+
+        // signal 스와이퍼
+        const items = [
+            {
+                artist: "이용권",
+                title: "무제한 이용권\n100원",
+                tag: "혜택",
+                badge: "HOT",
+                desc: "지금 바로 시작하세요\n무제한 스트리밍 혜택",
+                featured: false,
+                thumbImg: "./img/sig1.png",
+                mainImg: "./img/sig1_main.png",
+            },
+            {
+                artist: "TWS",
+                title: "널 따라가 \n폴라로이드 이벤트",
+                tag: "이벤트",
+                badge: "NOW",
+                desc: "널 따라가 (You, You)\n음원 구매 시 폴라로이드 증정",
+                featured: true,
+                thumbImg: "./img/sig2.png",
+                mainImg: "./img/sig2_main.png",
+            },
+            {
+                artist: "YENA (최예나)",
+                title: "캐치 캐치 챌린지",
+                tag: "챌린지",
+                badge: "HOT",
+                desc: "캐치 캐치 챌린지\n지금 바로 참여하세요",
+                featured: true,
+                thumbImg: "./img/sig3.png",
+                mainImg: "./img/sig3_main.png",
+            },
+            {
+                artist: "NMIXX",
+                title: "Heavy Serenade\n채팅이벤트",
+                tag: "이벤트",
+                badge: "EVENT",
+                desc: "Heavy Serenade\n채팅 이벤트 참여하기",
+                featured: false,
+                thumbImg: "./img/sig4.png",
+                mainImg: "./img/sig4_main.png",
+            },
+            {
+                artist: "I.O.I",
+                title: "Comeback 팬싸인회",
+                tag: "싸인회",
+                badge: "HOT",
+                desc: "Comeback 사인회\n신청 마감 임박!",
+                featured: false,
+                thumbImg: "./img/sig5.png",
+                mainImg: "./img/sig5_main.png",
+            },
+            {
+                artist: "CORTIS",
+                title: "REDRED 팬싸인회",
+                tag: "싸인회",
+                badge: "EVENT",
+                desc: "REDRED\n앨범 구매 시 응모 가능",
+                featured: false,
+                thumbImg: "./img/sig6.png",
+                mainImg: "./img/sig6_main.png",
+            },
+            {
+                artist: "LE SSERAFIM",
+                title: "디지털 싱글앨범\nICONIC BY MISTAKE 발매",
+                tag: "이벤트",
+                badge: "NEW",
+                desc: "해야 (HEYA)\n특별 이벤트 참여 가능",
+                featured: false,
+                thumbImg: "./img/sig7.png",
+                mainImg: "./img/sig7_main.png",
+            },
+        ];
+
+
+        // 썸네일 슬라이드 생성
+        const wrapper = document.getElementById('swiperWrapper');
+        items.forEach((item, i) => {
+            const slide = document.createElement('div');
+            slide.className = 'swiper-slide' + (item.featured ? ' featured' : '');
+            slide.setAttribute('data-real-index', i);
+            slide.innerHTML = `
+                <img src="${item.thumbImg}" alt="${item.artist}_이미지">
+                <div class="thumb-info">
+                <div class="thumb-artist">${item.artist}</div>
+                <div class="thumb-title">${item.title.replace('\n', '<br>')}</div>
+                
+                </div>`;
+            slide.addEventListener('click', () => selectItem(i));
+            wrapper.appendChild(slide);
+        });
+
+        // Swiper 초기화
+        const swiper = new Swiper('.thumb-swiper', {
+            loop: true,
+            slidesPerView: 5,
+            spaceBetween: 20,
+            // centeredSlides: true,
+            breakpoints: {
+                0:   { slidesPerView: 1.7 },
+                480: { slidesPerView: 2.5 },
+                600: { slidesPerView: 3 },
+                768: { slidesPerView: 4 },
+                960: { slidesPerView: 4.7 },
+            }
+        });
+
+        // 메인 배너 업데이트
+        function selectItem(i) {
+            const item = items[i];
+
+            // 메인 이미지 교체 + 페이드 효과
+            const mainImg = document.getElementById('mainImg');
+            mainImg.classList.remove('fade-enter');
+            void mainImg.offsetWidth; // 리플로우로 애니메이션 재시작
+            mainImg.src = item.mainImg;
+            mainImg.alt = item.artist;
+            mainImg.classList.add('fade-enter');
+
+            document.getElementById('mainBadge').textContent = item.badge;
+            document.getElementById('mainTag').textContent   = item.tag;
+            document.getElementById('mainTitle').textContent = item.artist;
+            document.getElementById('mainDesc').innerHTML    = item.desc.replace('\n', '<br>');
+
+            // active 클래스 이동
+            document.querySelectorAll('.thumb-swiper .swiper-slide').forEach((el) => {
+                const realIdx = parseInt(el.getAttribute('data-real-index'));
+                el.classList.toggle('active', realIdx === i);
+            });
+        }
+
+        // 첫 번째 항목 기본 선택
+        selectItem(1);
+        
+
+        // 자동 슬라이드 (3초마다)
+        let currentIdx = 1;
+
+        let timer = setInterval(() => {
+            currentIdx = (currentIdx + 1) % items.length;
+            selectItem(currentIdx);
+        }, 3000);
+
+        // 마우스 올리면 멈춤, 떼면 재시작
+        document.querySelector('.signal').addEventListener('mouseenter', () => clearInterval(timer));
+        // timer : setInterval의 변수
+        document.querySelector('.signal').addEventListener('mouseleave', () => {
+            timer = setInterval(() => {
+                currentIdx = (currentIdx + 1) % items.length;
+                selectItem(currentIdx);
+            }, 3000);
+        });
+
+        // 더보기 버튼
+        document.querySelector(".chat .more").addEventListener("click",function(){
+            alert("준비 중 인 서비스입니다.");
+        })
+
+    // aside
+        // aside_position/데이터 입력
+        const item = document.querySelectorAll(".ch_cont > article");
+        const aside = document.querySelector("aside");
+        const close = document.querySelector("aside .close")
+
+        const chatItems = [
+            {
+                name: "PLAVE",
+                img: "./img/chat1.jfif",
+                badge: "live",
+                song: "괜찮아 사랑이니까 (Original)",
+                audio: "./img/01.mp3",
+                chats: [
+                    { user: "별빛플리", msg: "오늘도 플레이브 덕분에 행복해!", purple: false },
+                    { user: "밤비", msg: "오늘 귀여웠어?", purple: true },
+                    { user: "for_plave", msg: "늘 지금처럼 빛나줘✨", purple: false },
+                    { user: "플레이브라디오", msg: "플레이브 믿고 듣는다", purple: false },
+                    { user: "예준", msg: "플리 뭐해?", purple: true },
+                    { user: "예준", msg: "당연히 나 생각하고 있었지? 😏", purple: true },
+                    { user: "여섯번째계절", msg: "한 소절에 인생 3회차 체험함.", purple: false },
+                    { user: "푸른은하", msg: "예준이 목소리 들으러 왔어!", purple: false },
+                    { user: "plli.diary", msg: "노아 음색 사랑해", purple: false },
+                    { user: "starlight.plli", msg: "천재 아이돌 밤비✨", purple: false },
+                    { user: "별들의기록", msg: "은호 무대 최고", purple: false },
+                    { user: "은호", msg: "오늘도 고생했어", purple: true },
+                    { user: "우주를걷다", msg: "플레이브 꽃길만 걷자", purple: false },
+                    { user: "플브음표", msg: "듣자마자 최애곡 자리 뺏김.", purple: false },
+                    { user: "bluegalaxy_", msg: "플리 출석💙", purple: false },
+                    { user: "청춘의플레이브", msg: "하민이 오늘도 빛난다", purple: false },
+                    { user: "하민", msg: "보고 싶었어", purple: true },
+                    { user: "별빛라디오", msg: "오늘도 플레이브 플레이리스트 무한 반복", purple: false },
+                    { user: "은하편지", msg: "무대 위에서 가장 빛나는 플레이브", purple: false },
+                    { user: "노아", msg: "잘 잤어?", purple: true },
+                    { user: "ourplave", msg: "플레이브는 사랑이야", purple: false },
+                ]
+            },
+            {
+                name: "황민현",
+                img: "./img/chat2.jpg",
+                badge: "live",
+                song: "Truth",
+                audio: "./img/02.mp3",
+                chats: [
+                    { user: "복숭아달빛", msg: "무대 위 민현은 언제나 최고야.", purple: false },
+                    { user: "황도정류장", msg: "오늘도 좋은 공연 기대할게!", purple: false },
+                    { user: "민현", msg: "이번 노래 어때?", purple: true },
+                    { user: "hidden_track", msg: "민현이의 노력이 빛나는 순간", purple: false },
+                    { user: "달빛민현", msg: "이번 활동도 건강하게, 행복하게!", purple: false },
+                    { user: "복숭아필름", msg: "황도 출석 완료🙋‍♀️", purple: false },
+                    { user: "민현우체통", msg: "민현아 목소리 들으러 왔어", purple: false },
+                    { user: "peachletter", msg: "또 명곡 나왔네.", purple: false },
+                    { user: "행복관측소", msg: "이번에도 귀를 찢어놓으셨네요.", purple: false },
+                    { user: "peachmoon", msg: "음색 미쳤다...✨", purple: false },
+                    { user: "민현", msg: "열심히 준비했으니 행복하게 들어줘", purple: true },
+                    { user: "dear_mh", msg: "나만 듣기 아까움.", purple: false },
+                    { user: "최애주의보", msg: "울지 않으려 했는데 실패.", purple: false },
+                    { user: "after_mh", msg: "한 곡 들으려고 켰는데 앨범 끝남.", purple: false },
+                    { user: "반복재생", msg: "오늘도 반짝반짝 빛나는 하루 보내!", purple: false },
+                    { user: "for_hmh", msg: "데이터 다 써도 후회 없음.", purple: false },
+                    { user: "vinylcloud", msg: "음원 사이트 서버도 감탄 중.", purple: false },
+                ]
+            },
+            {
+                name: "RIIZE",
+                img: "./img/chat3.jfif",
+                badge: "chat",
+                song: "KILL SHOT",
+                audio: "./img/03.mp3",
+                chats: [
+                    { user: "riizefilm", msg: "건강하고 행복하게 활동하자.", purple: false },
+                    { user: "riizearchive", msg: "라이즈와 함께 성장하는 중✨", purple: false },
+                    { user: "for_riize", msg: "언제나 빛나는 라이즈☀️", purple: false },
+                    { user: "briize.zip", msg: "브리즈는 늘 여기 있어🧡", purple: false },
+                    { user: "memories.page", msg: "수능 금지곡 예약.", purple: false },
+                    { user: "siren_archive", msg: "음원도 무대도 대박 나자🔥", purple: false },
+                    { user: "love119_", msg: "기타 소리만 들어도 설렌다", purple: false },
+                    { user: "boomboombase", msg: "오늘도 라이즈 플레이리스트 1번.", purple: false },
+                    { user: "impossible_note", msg: "Love 119 무한 반복 중", purple: false },
+                    { user: "odysseyfilm", msg: "추억이 되는 노래를 만들어줘서 고마워.", purple: false },
+                    { user: "flyuprecord", msg: "이번 컴백도 레전드 예약.", purple: false },
+                    { user: "youthmelody", msg: "무한반복 ON.", purple: false },
+                    { user: "라이즈의계절", msg: "최고의 퍼포머", purple: false },
+                    { user: "라이즈기록장", msg: "오늘도 잘생김 갱신 중.", purple: false },
+                    { user: "브리즈일기", msg: "원빈은 존재 자체가 청춘.", purple: false },
+                    { user: "라이즈페이지", msg: "뮤비에 비보잉 추는 원빈 실존", purple: false },
+                ]
+            },
+            {
+                name: "aespa",
+                img: "./img/chat4.jpg",
+                badge: "chat",
+                song: "LEMONADE",
+                audio: "./img/04.mp3",
+                chats: [
+                    { user: "에스파일기", msg: "심장에 너무 해로운데요?", purple: false },
+                    { user: "광야정류장", msg: "오늘도 Supernova 무한반복✨", purple: false },
+                    { user: "SYNK.zip", msg: "You know it's aespa!", purple: false },
+                    { user: "nextlevel_diary", msg: "에스파는 항상 Next Level.", purple: false },
+                    { user: "my.archive", msg: "Whiplash 들으면 심장이 뛴다", purple: false },
+                    { user: "for_aespa", msg: "에스파는 매번 레전드 갱신 중.", purple: false },
+                    { user: "aespafilm", msg: "카리나 미모는 국가유산.", purple: false },
+                    { user: "마이보관함", msg: "오늘도 무대 찢었다", purple: false },
+                    { user: "마이우체통", msg: "오늘도 귀 호강 완료", purple: false },
+                    { user: "에스파기록장", msg: "믿고 듣는 윈터.", purple: false },
+                    { user: "에스파의계절", msg: "닝닝 고음은 전설", purple: false },
+                    { user: "마이의페이지", msg: "평에하💙", purple: false },
+                    { user: "nextlevelpage", msg: "에스파는 늘 정답", purple: false },
+                    { user: "spicydiary", msg: "에스파 최고✨", purple: false },
+                    { user: "dramafilm", msg: "마이 출석💙", purple: false },
+                    { user: "supernova.zip", msg: "음원 차트 씹어 먹자!", purple: false },
+                ]
+            },
+            {
+                name: "CORTIS",
+                img: "./img/chat5.jpg",
+                badge: "chat",
+                song: "REDRED",
+                audio: "./img/05.mp3",
+                chats: [
+                    { user: "코어의계절", msg: "내가 원하는 아이돌 = 코르티스", purple: false },
+                    { user: "코어우체통", msg: "오늘도 GO! 무한반복", purple: false },
+                    { user: "코어보관함", msg: "노래 들으러 왔다가 인생을 맡기고 감.", purple: false },
+                    { user: "afterchorus", msg: "우리의 청춘이 되어줘서 고마워.", purple: false },
+                    { user: "청춘기록.zip", msg: "What You Want처럼 오래오래 함께하자!", purple: false },
+                    { user: "코어일기장", msg: "오늘도 레전드 비주얼", purple: false },
+                    { user: "푸른여름기록", msg: "오늘도 플레이리스트 1순위", purple: false },
+                    { user: "소년의페이지", msg: "오늘도 RedRed처럼 뜨겁게", purple: false },
+                    { user: "별빛청춘", msg: "음원 차트 씹어 먹자!", purple: false },
+                    { user: "여름의코어", msg: "코어의 자랑, 코르티", purple: false },
+                    { user: "coloroutside", msg: "또 과몰입 시작.", purple: false },
+                    { user: "outside_the_lines", msg: "코어 출석", purple: false },
+                    { user: "좋아하는중", msg: "코르티스의 열정을 응원해", purple: false },
+                    { user: "colorwithcortis", msg: "무대 위 코르티스는 늘 레드존", purple: false },
+                    { user: "ourcortis", msg: "코르티스는 언제나 옳다", purple: false },
+                ]
+            },
+            {
+                name: "izna",
+                img: "./img/chat6.jfif",
+                badge: "chat",
+                song: "Love All",
+                audio: "./img/06.mp3",
+                chats: [
+                    { user: "푸른여름기록", msg: "오늘도 빛나는 이즈나", purple: false },
+                    { user: "iznafilm", msg: "늘 응원하고 있어!", purple: false },
+                    { user: "소녀의계절", msg: "무대 위에서 가장 빛나", purple: false },
+                    { user: "이즈나한장면", msg: "내 재생목록 = 이즈나 단독 콘서트.", purple: false },
+                    { user: "꿈의보관함", msg: "좋은 음악 들려줘서 고마워", purple: false },
+                    { user: "별빛이즈나", msg: "플레이리스트에서 못 나가겠어", purple: false },
+                    { user: "반짝이는순간", msg: "목소리만 들어도 기분이 좋아져.", purple: false },
+                    { user: "달빛우체통", msg: "귀에서 안 나가는데 책임져", purple: false },
+                    { user: "우리의청춘", msg: "컴백 감사합니다. 살아갈 이유 생김.", purple: false },
+                    { user: "별빛필름", msg: "이어폰 배터리가 먼저 포기함", purple: false },
+                    { user: "ourizna", msg: "자랑스러운 이즈나💙", purple: false },
+                    { user: "이즈나의계절", msg: "컴백 기대 중", purple: false },
+                    { user: "이즈나기록관", msg: "이즈나 음악은 늘 기다려져.", purple: false },
+                    { user: "izna.diary", msg: "오늘 무대 진짜 레전드였어.", purple: false },
+                    { user: "이즈나즈나", msg: "통장 잔고보다 재생 횟수가 많음.", purple: false },
+                ]
+            },
+        ];  
+        item.forEach((el, i) => {
+            el.addEventListener("click",e=>{
+                const data = chatItems[i];
+
+                // as_badge 내용 변경
+                const asBadge = aside.querySelector(".as_badge");
+                if (data.badge === "live") {
+                    asBadge.innerHTML = `<em>live </em>채팅중인 아티스트`;
+                } else {
+                    asBadge.innerHTML = `chatting channel`;
+                }
+
+                // aside 내용 업데이트
+                aside.querySelector(".artist").textContent = data.name;
+                aside.querySelector(".as_info img").src = data.img;
+                aside.querySelector(".as_info img").alt = data.name + "_이미지";
+                aside.querySelector(".sing").textContent = data.song;
+                aside.querySelector(".audio").src = data.audio;
+
+                // aside.querySelector(".audio").textContent = data.audio;
+
+                // 채팅 목록 업데이트
+                const ul = aside.querySelector(".as_rolling ul");
+                ul.innerHTML = data.chats.map(chat => `
+                    <li class="${chat.purple ? 'purple' : ''}">
+                        <em>${chat.user}</em> ${chat.msg}
+                    </li>
+                `).join('');
+
+                // 롤링 재시작
+                ul.style.top = '0';
+
+                aside.classList.add("on");
+
+                // 버튼 클릭 시 노래 재생 정지
+                let playBtn = aside.querySelector(".play"); 
+                let pauseBtn = aside.querySelector(".pause");
+
+                playBtn.onclick = function() {
+                    aside.querySelector(".audio").play();
+                }
+                pauseBtn.onclick = function() {
+                    aside.querySelector(".audio").pause();
+                }
+
+            })
+            close.addEventListener("click",function(){
+                aside.classList.remove("on");
+                aside.querySelector(".audio").pause();
+            })
+        })
+        // aside_rolling 
+        const list = $(".as_rolling ul");
+        const listH = 50;
+
+        list.append(list.html());
+
+        function rolling() {
+            list.animate({ top: -listH }, 1000, "linear", function() {
+                list.find("li:first-child").appendTo(list);
+                list.css("top", 0);
+            });
+        }
+
+        setInterval(rolling, "linear");
+
+        // aside_input
+        document.querySelector("aside .as_rolling .chat_input").addEventListener("click",function(){
+            alert("로그인이 필요합니다.");
+        })
+
+    // 메인에서 서브 이동시 스크롤
+        $(function() {
+            if (location.hash) {
+                let target = $(location.hash);
+                $("html, body").animate({ scrollTop: target.offset().top }, 600);
+            }
+        });
+
+    // footer
+        $(".f_nav ul li a").click(function (e) {
+            e.preventDefault();
+            alert("상업적 이용이 아닌 포트폴리오 용으로 제작되었습니다.");
+        });
+    </script>
+
+</body>
+
+</html>

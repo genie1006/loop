@@ -1,0 +1,784 @@
+@charset "utf-8";
+
+@media(max-width:1210px){
+    
+    .container{width: 100%;}
+
+    /* header */
+    .header .nav ul li{
+        padding: 20px 15px;
+    }
+    .header .search .sch .input_text{
+        width: 150px;
+    }
+
+    /* txt */
+    .txt > strong{
+        font-size: 20px;
+    }
+
+    .txt > p{
+        font-size: 14px;
+    }
+
+    .txt > dl > span{
+        width: 95px;
+        height: 37px;
+    }
+
+
+    .txt > dl > span >p{
+        text-align: center;
+        line-height: 39px;
+        
+    }
+
+    /* 발라드박스 */
+    .ballad > .b1 , .ballad > .b2 , .ballad > .b3{
+        width: 490px;
+        height: 190px;
+    }
+
+    .ballad > .b1 > a > img , .ballad > .b2 > a > img , .ballad > .b3 > a > img{
+        width: 170px;
+        height: 170px;
+    }
+
+
+    /*인디박스 */
+
+    .indi > .i1 , .indi > .i2 , .indi > .i3{
+        width: 490px;
+        height: 190px;
+    }
+
+    .indi > .i1 > a > img , .indi > .i2 > a > img , .indi > .i3 > a > img{
+        width: 170px;
+        height: 170px;}
+
+    /* 밴드박스 */
+
+    .band > .bd1 , .band > .bd2 , .band > .bd3{
+        width: 490px;
+        height: 190px;
+    }
+
+    .band > .bd1 > a > img , .band > .bd2 > a > img , .band > .bd3 > a > img{
+        width: 170px;
+        height: 170px;
+    }
+
+    /* 댄스박스 */
+
+    .dance > .d1 , .dance > .d2 , .dance > .d3{
+        width: 490px;
+        height: 190px;
+    }
+
+    .dance > .d1 > a > img , .dance > .d2 > a > img , .dance > .d3 > a > img{
+        width: 170px;
+        height: 170px;
+    }   
+
+    /* footer */
+    .footer .f_center .f_nav ul li a{
+        padding: 5px;
+    }
+
+    html,
+    body{
+        overflow-x:hidden;
+    }
+}
+@media(max-width:1024px){
+    h3{
+        height: 60px;
+        border-radius: 30px;
+        font-size: 26px;
+        line-height: 55px;
+    }
+    
+    /* txt */
+    .txt > strong{
+        font-size: 20px;
+    }
+
+    .txt > p{
+        font-size: 14px;
+    }
+
+    .txt > dl > span{
+        width: 90px;
+        height: 32px;
+    }
+
+
+    .txt > dl > span >p{
+        text-align: center;
+        line-height: 32px;
+        
+    }
+
+    /* 발라드박스 */
+    .ballad > .b1 , .ballad > .b2 , .ballad > .b3{
+        width: 450px;
+        height: 150px;
+    }
+
+    .ballad > .b1 > a > img , .ballad > .b2 > a > img , .ballad > .b3 > a > img{
+        width: 120px;
+        height: 120px;
+    }
+
+
+    /*인디박스 */
+
+    .indi > .i1 , .indi > .i2 , .indi > .i3{
+        width: 450px;
+        height: 150px;
+    }
+
+    .indi > .i1 > a > img , .indi > .i2 > a > img , .indi > .i3 > a > img{
+        width: 120px;
+        height: 120px;}
+
+    /* 밴드박스 */
+
+    .band > .bd1 , .band > .bd2 , .band > .bd3{
+        width: 450px;
+        height: 150px;
+    }
+
+    .band > .bd1 > a > img , .band > .bd2 > a > img , .band > .bd3 > a > img{
+        width: 120px;
+        height: 120px;
+    }
+
+    /* 댄스박스 */
+
+    .dance > .d1 , .dance > .d2 , .dance > .d3{
+        width: 450px;
+        height: 150px;
+    }
+
+    .dance > .d1 > a > img , .dance > .d2 > a > img , .dance > .d3 > a > img{
+        width: 120px;
+        height: 120px;
+    }
+
+    /* 탭버튼1 */
+
+
+    .s_tabmenu1 > .tab_btn1 >ul >li{
+        width: 150px;
+        height: 55px;
+    }
+
+    .s_tabmenu1 > .tab_btn1 >ul >li >a{
+        line-height: 55px;
+        font-size: 23px;
+        
+    }
+
+    /* 탭버튼2 */
+
+
+    .s_tabmenu2 > .tab_btn2 >ul >li{
+        width: 150px;
+        height: 55px;
+    }
+    .s_tabmenu2 > .tab_btn2 >ul >li >a{
+        line-height: 55px;
+        font-size: 23px;
+        
+    }
+    /* footer */
+    .footer .f_center .f_nav ul li a{
+        font-size: 12px;
+    }
+}
+@media(max-width:960px){
+
+    .actions > .prev , .actions > .next{
+    font-size: 30px;
+}
+
+    /* header */
+    .header .logo{
+        width: 100%;
+        height: 70px;
+    }
+    .header .nav{
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 300px;
+        background-color: rgba(204, 102, 255, 0.5);
+        text-align: center;
+        margin-top: 0;
+        padding-top: 60px;
+    }
+    .header .nav ul li{
+        display: block;
+        padding: 20px;
+    }
+    .header .nav.on{
+        display: block;
+    }
+    .header .search{
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 0px;
+        width: 300px;
+        margin-top: 0;
+        padding: 20px;
+        text-align: center;
+    }
+    .header .search .sch .input_text{
+        width: 200px;
+        outline: none;
+        margin-right: 5px;
+    }
+    .header .search .sch_smit{
+        width: 30px;
+        text-align: center;
+        outline: none;
+        cursor: pointer;
+    }
+    .header .search.on{
+        display: block;
+    }
+    .header .m_nav{
+        width: 35px;
+        height: 30px;
+        position: absolute;
+        top: 35px;
+        right: 20px;
+    }
+    .header .m_nav span{
+        display: block;
+        width: 100%;
+        height: 4px;
+        background-color: var(--purple100);
+        position: relative;
+        border-radius: 3px;
+    }
+    .header .m_nav span::before{
+        content: "";
+        position: absolute;
+        bottom: 12px;
+        left: 0;
+        width: 100%;
+        height: 4px;
+        background-color: var(--purple100);
+        transition: 0.3s;
+        border-radius: 3px;
+    }
+    .header .m_nav span::after{
+        content: "";
+        position: absolute;
+        top: 12px;
+        right: 0;
+        width: 100%;
+        height: 4px;
+        background-color: var(--purple100);
+        transition: 0.3s;
+        border-radius: 3px;
+    }
+    .header .m_nav.on span::before, .header .m_nav.on span::after{
+        width: 40%;
+    }
+
+    .tab_wrap{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* 탭1 */
+    .s_tabmenu1 > .tab_btn1 >ul >li >a{
+        font-size: 25px;
+    
+    }
+    /* 탭2 */
+    .s_tabmenu2 > .tab_btn1 >ul >li >a{
+        font-size: 25px;
+    
+    }
+
+    /* 박스 */
+
+    /* txt */
+    .txt > strong{
+        font-size: 20px;
+    }
+
+    .txt > p{
+        font-size: 14px;
+    }
+
+    .txt > dl > span{
+        width: 95px;
+        height: 37px;
+    }
+
+
+    .txt > dl > span >p{
+        text-align: center;
+        line-height: 39px;
+        
+    }
+
+    /* 발라드박스 */
+
+    .ballad > .b1 , .ballad > .b2 , .ballad > .b3{
+        width: 490px;
+        height: 190px;
+        padding-left: 50px;
+    }
+
+    .ballad > .b1 > a > img , .ballad > .b2 > a > img , .ballad > .b3 > a > img{
+        width: 170px;
+        height: 170px;
+    }
+
+
+    /*인디박스 */
+
+    .indi > .i1 , .indi > .i2 , .indi > .i3{
+        width: 490px;
+        height: 190px;
+    }
+
+    .indi > .i1 > a > img , .indi > .i2 > a > img , .indi > .i3 > a > img{
+        width: 170px;
+        height: 170px;}
+
+    /* 밴드박스 */
+
+    .band > .bd1 , .band > .bd2 , .band > .bd3{
+        width: 490px;
+        height: 190px;
+    }
+
+    .band > .bd1 > a > img , .band > .bd2 > a > img , .band > .bd3 > a > img{
+        width: 170px;
+        height: 170px;
+    }
+
+    /* 댄스박스 */
+
+    .dance > .d1 , .dance > .d2 , .dance > .d3{
+        width: 490px;
+        height: 190px;
+    }
+
+    .dance > .d1 > a > img , .dance > .d2 > a > img , .dance > .d3 > a > img{
+        width: 170px;
+        height: 170px;
+    }
+
+    /* footer */
+    .footer{position: relative;}
+    .footer .f_logo{
+        width: 50%;
+        height: 100px;
+
+    }
+    .footer .f_center{
+        width: 100%;
+        height: 100px;
+
+    }
+    .footer .f_sns{
+        width: 50%;
+        height: 100px;
+        position: absolute;
+        top: 0;
+        right: 0;
+    }
+}
+@media(max-width:768px){
+     .header .nav{
+        width: 200px;
+    }
+    .header .search{
+        width: 200px;
+    }
+    .header .search .sch .input_text{
+        width: 150px;
+    }
+    .header .search .sch_smit{
+        display: none;
+    }
+}
+@media(max-width:600px){
+    /* 발라드박스 */
+
+    .band > .bd1 , .band > .bd2 , .band > .bd3 , .dance > .d1 , .dance > .d2 , .dance > .d3 , .indi > .i1 , .indi > .i2 , .indi > .i3 , .ballad > .b1 , .ballad > .b2 , .ballad > .b3{
+    padding-left: 30px;
+    }
+
+    .ballad > .b1 , .ballad > .b2 , .ballad > .b3 , .indi > .i1 , .indi > .i2 , .indi > .i3 , .band > .bd1 , .band > .bd2 , .band > .bd3 , .dance > .d1 , .dance > .d2 , .dance > .d3{
+        width: 460px;
+        height: 160px;
+        justify-content: center;
+    }
+
+    .ballad > .b1 > a > img , .ballad > .b2 > a > img , .ballad > .b3 > a > img , .indi > .i1 > a > img , .indi > .i2 > a > img , .indi > .i3 > a > img , .band > .bd1 > a > img , .band > .bd2 > a > img , .band > .bd3 > a > img , .dance > .d1 > a > img , .dance > .d2 > a > img , .dance > .d3 > a > img{
+        width: 140px;
+        height: 140px;
+    }
+}
+@media(max-width:540px){
+    body{padding-top: 70px;}
+    h3{
+        height: 50px;
+        font-size: 20px;
+        line-height: 46px;
+        border-radius: 25px;
+    }
+    .s_genre h3{
+        padding: 0 20px;
+    }
+}
+@media(max-width:480px){
+    /* header */
+    .header .logo{
+        height: 50px;
+    }
+    .header .nav{
+        width: 150px;
+        top: 50px;
+        padding-top: 40px;
+    }
+    .header .nav ul li{
+        padding: 10px;
+    }
+    .header .nav ul li a{
+        font-size: 16px;
+    }
+    .header .search{
+        width: 150px;
+        top: 50px;
+        padding: 10px 20px;
+    }
+    .header .search .sch .input_text{
+        width: 120px;
+    }
+    .header .m_nav{
+        width: 25px;
+        height: 22px;
+        top: 25px;
+    }
+    .header .m_nav span{
+        height: 3px;
+        border-radius: 1px;
+    }
+    .header .m_nav span::before{
+        bottom: 6px;
+        height: 3px;
+        border-radius: 1px;
+    }
+    .header .m_nav span::after{
+        top: 6px;
+        height: 3px;
+        border-radius: 1px;
+    }
+
+    /*상단 영상*/
+    .cards {
+    width: 250px;
+    height: 350px;
+    }
+
+    .cards > li > span > video{
+        width: 200px;
+        height: 200px;
+        border-radius: 20px;
+    }
+
+    .cards > li >dl{
+        left: 20;
+    }
+
+
+    .cards > li >dl >dd{
+        font-size: 12px;
+        padding: 6px 0;
+    }
+
+    .cards > li >dl >dd::before{
+        width: 180px;
+    }
+
+
+    .cards > li >dl >dd >i{
+        right: -65px;
+    }
+
+    /* 상단 영상 댄스,밴드 */
+
+
+    .cards > li >.dl2 >dd{
+        font-size: 12px;
+        padding: 6px 0;
+    }
+
+    .cards > li >.dl2 >dd::before{
+        width: 180px;
+    }
+
+
+    .cards > li >.dl2 >dd >i{
+        right: -40px;
+    }
+
+
+    /* 탭 */
+
+
+    .s_tabmenu1 > .tab_btn1 >ul >li , .s_tabmenu2 > .tab_btn2 >ul >li{
+        width: 140px;
+        height: 55px;
+    }
+
+    .s_tabmenu1 > .tab_btn1 >ul >li >a , .s_tabmenu2 > .tab_btn2 >ul >li >a{
+        font-size: 20px;
+    }
+
+    .s_tabmenu2 > .tab_btn2 >ul >li{
+        margin: 50px 0px 60px 0px;
+    }
+
+    .s_tabmenu1 > .tab_btn1 >ul >li {
+        margin: 0px 0px 60px 0px;
+    }
+
+    br {
+        display: none;
+    }
+
+
+    /* 하단박스 */
+    /* txt */
+
+    .txt{
+        padding-left: 20px;
+    }
+
+    .txt > strong{
+        font-size: 12px;
+    }
+
+    .txt > p{
+        font-size: 10px;
+        padding-bottom: 5px;
+    }
+
+    .txt > dl > span{
+        width: 60px;
+        height: 23px;
+    }
+
+
+    .txt > dl > span >p{
+        line-height: 23px;
+        font-size: 10px;
+    }
+
+    .b2 , .i2 ,.bd2 , .d2{
+        margin: 10px 0;
+    }
+
+    /* 이미지 */
+
+    .band > .bd1 , .band > .bd2 , .band > .bd3 , .dance > .d1 , .dance > .d2 , .dance > .d3 , .indi > .i1 , .indi > .i2 , .indi > .i3 , .ballad > .b1 , .ballad > .b2 , .ballad > .b3{
+    padding-left: 10px;
+    }
+
+    .ballad > .b1 , .ballad > .b2 , .ballad > .b3 , .indi > .i1 , .indi > .i2 , .indi > .i3 , .band > .bd1 , .band > .bd2 , .band > .bd3 , .dance > .d1 , .dance > .d2 , .dance > .d3{
+        width: 300px;
+        height: 110px;
+    }
+
+    .ballad > .b1 > a > img , .ballad > .b2 > a > img , .ballad > .b3 > a > img , .indi > .i1 > a > img , .indi > .i2 > a > img , .indi > .i3 > a > img , .band > .bd1 > a > img , .band > .bd2 > a > img , .band > .bd3 > a > img , .dance > .d1 > a > img , .dance > .d2 > a > img , .dance > .d3 > a > img{
+        width: 70px;
+        height: 70px;
+    }
+
+    .ballad i , .indi i , .band i ,.dance i{ display: none};
+    /* footer */
+    .footer{position: relative;}
+    .footer .f_logo{
+        height: 80px;
+    }
+    .footer .f_center{
+        height: 60px;
+        justify-content: start;
+    }
+    .footer .f_center .f_nav ul li a{
+        font-size: 9px;
+        padding: 2px;
+    }
+    .footer .f_center .f_copy{
+        font-size: 9px;
+    }
+    .footer .f_sns{
+        height: 80px;
+        font-size: 30px;
+    }
+}
+@media(max-width:420px){
+    body{padding-top: 70px;}
+    h3{
+        font-size: 16px;
+    }
+    .s_genre h3{
+        padding: 0 15px;
+    }
+}
+@media(max-width:320px){
+    h3{
+        height: 40px;
+        font-size: 14px;
+        line-height: 37px;
+        border-radius: 20px;
+    }
+
+    /* header */
+    .header .logo{
+        height: 30px;
+    }
+    .header .nav{
+        width: 100px;
+        top: 30px;
+    }
+    .header .nav ul li{
+        padding: 5px;
+    }
+    .header .nav ul li a{
+        font-size: 12px;
+    }
+    .header .search{
+        width: 100px;
+        top: 30px;
+        padding: 10px;
+    }
+    .header .search .sch .input_text{
+        width: 70px;
+        font-size: 12px;
+        height: 15px;
+    }
+    .header .m_nav{
+        width: 20px;
+        height: 22px;
+        top: 15px;
+        right: 15px;
+    }
+    .header .m_nav span{
+        height: 2px;
+        border-radius: 1px;
+    }
+    .header .m_nav span::before{
+        bottom: 4px;
+        height: 2px;
+        border-radius: 1px;
+    }
+    .header .m_nav span::after{
+        top: 4px;
+        height: 2px;
+        border-radius: 1px;
+    }
+
+    /* 탭 */
+
+
+    .s_tabmenu1 > .tab_btn1 >ul >li , .s_tabmenu2 > .tab_btn2 >ul >li{
+        width: 130px;
+        height: 45px;
+    }
+
+    .s_tabmenu1 > .tab_btn1 >ul >li >a , .s_tabmenu2 > .tab_btn2 >ul >li >a{
+        font-size: 20px;
+        line-height: 45px;
+    }
+
+    .s_tabmenu2 > .tab_btn2 >ul >li{
+        margin: 50px 0px 60px 0px;
+    }
+
+    .s_tabmenu1 > .tab_btn1 >ul >li {
+        margin: 0px 0px 60px 0px;
+    }
+
+
+
+
+    /* 하단박스 */
+    /* txt */
+
+    .txt{
+        padding-left: 10px;
+    }
+
+    .txt > strong{
+        font-size: 12px;
+    }
+
+    .txt > p{
+        font-size: 9px;
+        padding-bottom: 3px;
+    }
+
+    .txt > dl > span{
+        width: 50px;
+        height: 23px;
+    }
+
+
+    .txt > dl > span >p{
+        line-height: 23px;
+        font-size: 9px;
+    }
+
+    .b2 , .i2 ,.bd2 , .d2{
+        margin: 10px 0;
+    }
+
+
+    /* 이미지 */
+        .band > .bd1 , .band > .bd2 , .band > .bd3 , .dance > .d1 , .dance > .d2 , .dance > .d3 , .indi > .i1 , .indi > .i2 , .indi > .i3 , .ballad > .b1 , .ballad > .b2 , .ballad > .b3{
+    padding-left: 10px;
+    }
+
+    .ballad > .b1 , .ballad > .b2 , .ballad > .b3 , .indi > .i1 , .indi > .i2 , .indi > .i3 , .band > .bd1 , .band > .bd2 , .band > .bd3 , .dance > .d1 , .dance > .d2 , .dance > .d3{
+        width: 280px;
+        height: 90px;
+    }
+
+    .ballad > .b1 > a > img , .ballad > .b2 > a > img , .ballad > .b3 > a > img , .indi > .i1 > a > img , .indi > .i2 > a > img , .indi > .i3 > a > img , .band > .bd1 > a > img , .band > .bd2 > a > img , .band > .bd3 > a > img , .dance > .d1 > a > img , .dance > .d2 > a > img , .dance > .d3 > a > img{
+        width: 70px;
+        height: 70px;
+    }
+
+    /* footer */
+    .footer .f_logo{
+        height: 60px;
+    }
+    .footer .f_center{
+        height: 50px;
+    }
+    .footer .f_center .f_nav ul li a{
+        font-size: 8px;
+    }
+    .footer .f_center .f_copy{
+        font-size: 8px;
+    }
+    .footer .f_sns{
+        height: 60px;
+        font-size: 25px;
+    }
+}

@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playlist > loop</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/all.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/media.css">
+    <link rel="icon" href="../img/icon.png">
+
+</head>
+
+<body>
+    <div id="wrap">
+        <header id="header">
+            <div class="container">
+                <div class="row">
+                    <header class="header clearfix">
+                        <h1 class="logo">
+                            <a href="../index.html"><img src="./img/logo.png" alt="loop로고이미지"></a>
+                        </h1>
+                        <nav class="nav">
+                            <ul>
+                                <li><a href="../index.html#chart">차트</a></li>
+                                <li><a href="../genre/index.html">장르</a></li>
+                                <li><a href="./index.html">플레이리스트</a></li>
+                                <li><a href="../signal/index.html">loop 시그널</a></li>
+                                <li><a href="../awards/index.html">loop 어워드</a></li>
+                            </ul>
+                        </nav>
+                        <div class="search">
+                            <span class="sch">
+                                <input type="text" id="text" class="input_text" onkeydown="enterSearch();"
+                                    placeholder="검색">
+                            </span>
+                            <button class="sch_smit" onclick="myFun()">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+                        </div>
+                        <div class="m_nav">
+                            <span></span>
+                        </div>
+                    </header>
+                </div>
+            </div>
+        </header>
+        <div id="top">
+            <button>Top</button>
+        </div>
+        <section id="banner">
+            <h1>Playlist</h1>
+        </section>
+        <section id="contents1">
+            <div class="container">
+                <section class="contents1">
+                    <article class="cont1_tit">
+                        <h3>#Hashtag</h3>
+                    </article>
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <video src="./img/contents1/feelingchange.mp4"
+                                    poster="./img/contents1/feelingchange_img.png" muted loop></video>
+                                <p>#기분전환</p>
+                                <span></span>
+                                <ul>
+                                    <li>
+                                        <img src="./img/contents1/feelingchange1.png" alt="비밀의 정원 앨범커버">
+                                        <span>비밀의 정원<em>아이유</em></span>
+                                    </li>
+                                    <li>
+                                        <img src="./img/contents1/feelingchange2.png" alt="오늘만 I LOVE YOU 앨범커버">
+                                        <span>오늘만 I LOVE YOU<em>BOYNEXTDOOR</em></span>
+                                    </li>
+                                    <li>
+                                        <img src="./img/contents1/feelingchange3.png" alt="앨범커버">
+                                        <span>너 없인 안 된다<em>비투비</em></span>
+                                    </li>
+                                </ul>
+                                <a href="#javascript" class="listen">
+                                    <i class="fa-solid fa-play"></i>
+                                    듣기
+                                </a>
+                                <a href="#javascript" class="addpl">
+                                    <i class="fa-solid fa-folder-plus"></i>
+                                    플리추가
+                                </a>
+                            </div>
+                            <div class="swiper-slide black">
+                                <video src="./img/contents1/dreamy.mp4" poster="./img/contents1/dreamy_img.png" muted
+                                    loop></video>
+                                <p>#몽환</p>
+                                <span></span>
+                                <ul>
+                                    <li>
+                                        <img src="./img/contents1/dreamy1.png" alt="앨범커버">
+                                        <span>Dancing With Your Ghost<em>Sasha Alex Sloan</em></span>
+                                    </li>
+                                    <li>
+                                        <img src="./img/contents1/dreamy2.png" alt="앨범커버">
+                                        <span>Summertime Sadness<em>Lana Del Rey</em></span>
+                                    </li>
+                                    <li>
+                                        <img src="./img/contents1/dreamy3.png" alt="앨범커버">
+                                        <span>영원은 그렇듯<em>리도어(Redoor)</em></span>
+                                    </li>
+                                </ul>
+                                <a href="#javascript" class="listen">
+                                    <i class="fa-solid fa-play"></i>
+                                    듣기
+                                </a>
+                                <a href="#javascript" class="addpl">
+                                    <i class="fa-solid fa-folder-plus"></i>
+                                    플리추가
+                                </a>
+                            </div>
+                            <div class="swiper-slide black">
+                                <video src="./img/contents1/hip.mp4" poster="./img/contents1/hip_img.png" muted
+                                    loop></video>
+                                <p>#힙한</p>
+                                <span></span>
+                                <ul>
+                                    <li>
+                                        <img src="./img/contents1/hip1.png" alt="앨범커버">
+                                        <span>The Next Episode (Feat. Snoop Dogg)<em>Dr. Dre</em></span>
+                                    </li>
+                                    <li>
+                                        <img src="./img/contents1/hip2.png" alt="앨범커버">
+                                        <span>Pink + White<em>Frank Ocean</em></span>
+                                    </li>
+                                    <li>
+                                        <img src="./img/contents1/hip3.png" alt="앨범커버">
+                                        <span>Downtown Baby<em>블루(BLOO)</em></span>
+                                    </li>
+                                </ul>
+                                <a href="#javascript" class="listen">
+                                    <i class="fa-solid fa-play"></i>
+                                    듣기
+                                </a>
+                                <a href="#javascript" class="addpl">
+                                    <i class="fa-solid fa-folder-plus"></i>
+                                    플리추가
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <video src="./img/contents1/walk.mp4" poster="./img/contents1/walk_img.png" muted
+                                    loop></video>
+                                <p>#산책</p>
+                                <span></span>
+                                <ul>
+                                    <li>
+                                        <img src="./img/contents1/walk1.png" alt="앨범커버">
+                                        <span>초록을거머쥔우리는<em>잔나비</em></span>
+                                    </li>
+                                    <li>
+                                        <img src="./img/contents1/walk2.png" alt="앨범커버">
+                                        <span>1440<em>허각</em></span>
+                                    </li>
+                                    <li>
+                                        <img src="./img/contents1/walk3.png" alt="앨범커버">
+                                        <span>STYLE<em>Hearts2Hearts(하츠투하츠)</em></span>
+                                    </li>
+                                </ul>
+                                <a href="#javascript" class="listen">
+                                    <i class="fa-solid fa-play"></i>
+                                    듣기
+                                </a>
+                                <a href="#javascript" class="addpl">
+                                    <i class="fa-solid fa-folder-plus"></i>
+                                    플리추가
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <video src="./img/contents1/feelingup.mp4" poster="./img/contents1/feelingup_img.png"
+                                    muted loop></video>
+                                <p>#기분 업</p>
+                                <span></span>
+                                <ul>
+                                    <li>
+                                        <img src="./img/contents1/feelingup1.png" alt="앨범커버">
+                                        <span>사랑하게 될 거야<em>한로로</em></span>
+                                    </li>
+                                    <li>
+                                        <img src="./img/contents1/feelingup2.png" alt="앨범커버">
+                                        <span>빌려온 고양이 (Do the Dance)<em>아일릿(ILLIT)</em></span>
+                                    </li>
+                                    <li>
+                                        <img src="./img/contents1/feelingup3.png" alt="앨범커버">
+                                        <span>DRIP<em></em>BABYMONSTER</span>
+                                    </li>
+                                </ul>
+                                <a href="#javascript" class="listen">
+                                    <i class="fa-solid fa-play"></i>
+                                    듣기
+                                </a>
+                                <a href="#javascript" class="addpl">
+                                    <i class="fa-solid fa-folder-plus"></i>
+                                    플리추가
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <video src="./img/contents1/start.mp4" poster="./img/contents1/start_img.png" muted
+                                    loop></video>
+                                <p>#새로운 시작</p>
+                                <span></span>
+                                <ul>
+                                    <li>
+                                        <img src="./img/contents1/start1.png" alt="앨범커버">
+                                        <span>시작<em>가호(Gaho)</em></span>
+                                    </li>
+                                    <li>
+                                        <img src="./img/contents1/start2.png" alt="앨범커버">
+                                        <span>너에게 닿기를<em>10CM</em></span>
+                                    </li>
+                                    <li>
+                                        <img src="./img/contents1/start3.png" alt="앨범커버">
+                                        <span>다시 만난 세계 (Into The New World)<em>소녀시대(GIRLS' GENERATION)</em></span>
+                                    </li>
+                                </ul>
+                                <a href="#javascript" class="listen">
+                                    <i class="fa-solid fa-play"></i>
+                                    듣기
+                                </a>
+                                <a href="#javascript" class="addpl">
+                                    <i class="fa-solid fa-folder-plus"></i>
+                                    플리추가
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+        <section id="contents2">
+            <div class="container">
+                <section class="contents2 clearfix">
+                    <article class="cont2_tit">
+                        <h3>loop Picks</h3>
+                    </article>
+                    <div class="did1">
+                        <div class="popular">
+                            <img src="./img/contents2/popular1.png" alt="인기 플레이리스트">
+                            <i class="fa-solid fa-play"></i>
+                            <span>갑자기 갓생 살고싶어지는 열정뿜뿜 플리</span>
+                            <p>#기분전환</p>
+                            <p>#일상</p>
+                        </div>
+                        <div class="popular">
+                            <img src="./img/contents2/popular2.png" alt="인기 플레이리스트">
+                            <i class="fa-solid fa-play"></i>
+                            <span>된다! 된다! 인생이 술술 풀릴 것 같은 마법같은 노래들!</span>
+                            <p>#기분전환</p>
+                            <p>#밝은</p>
+                        </div>
+                        <div class="popular">
+                            <img src="./img/contents2/popular3.png" alt="인기 플레이리스트">
+                            <i class="fa-solid fa-play"></i>
+                            <span>듣기만해도 돈이 들어오는 음악들</span>
+                            <p>#활기찬</p>
+                            <p>#파워풀</p>
+                        </div>
+                        <div class="popular">
+                            <img src="./img/contents2/popular4.png" alt="인기 플레이리스트">
+                            <i class="fa-solid fa-play"></i>
+                            <span>사랑하는 사람과 듣기 좋은 한 여름밤의 꿈같은 노래들</span>
+                            <p>#설레는</p>
+                            <p>#달콤한</p>
+                        </div>
+                        <div class="popular">
+                            <img src="./img/contents2/popular5.png" alt="인기 플레이리스트">
+                            <i class="fa-solid fa-play"></i>
+                            <span>누구나 가슴 찢어지는 가슴 아픈 짝사랑 이야기</span>
+                            <p>#짝사랑</p>
+                            <p>#청춘</p>
+                        </div>
+                    </div>
+                    <div class="did2">
+                        <div class="popular">
+                            <img src="./img/contents2/popular6.png" alt="인기 플레이리스트">
+                            <i class="fa-solid fa-play"></i>
+                            <span>다 비켜! 내가 제일 잘나가! 자신감 충만한 playlist </span>
+                            <p>#활기찬</p>
+                            <p>#밝은</p>
+                        </div>
+                        <div class="popular">
+                            <img src="./img/contents2/popular7.png" alt="인기 플레이리스트">
+                            <i class="fa-solid fa-play"></i>
+                            <span>행운이여 나에게 오라! 인생 술술 풀리는 노래 모음</span>
+                            <p>#기분전환</p>
+                            <p>#신나는</p>
+                        </div>
+                        <div class="popular">
+                            <img src="./img/contents2/popular8.png" alt="인기 플레이리스트">
+                            <i class="fa-solid fa-play"></i>
+                            <span>괜찮아 누구나 다 실수 하는거야 위로가 필요한 나를 위해</span>
+                            <p>#위로</p>
+                            <p>#응원</p>
+                        </div>
+                        <div class="popular">
+                            <img src="./img/contents2/popular9.png" alt="인기 플레이리스트">
+                            <i class="fa-solid fa-play"></i>
+                            <span>프리티걸~ 듣기만해도 예뻐지는 주파.. 아니 노래들!</span>
+                            <p>#취향저격</p>
+                            <p>#통통튀는</p>
+                        </div>
+                        <div class="popular">
+                            <img src="./img/contents2/popular10.png" alt="인기 플레이리스트">
+                            <i class="fa-solid fa-play"></i>
+                            <span>도파민이 필요할 때, 테스토스테론 나오는 플리</span>
+                            <p>#각성</p>
+                            <p>#운동</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+        <section id="contents3">
+            <div class="container">
+                <section class="contents3">
+                    <article class="cont3_tit">
+                        <h3>Mood</h3>
+                    </article>
+                    <article class="cont3_cont clearfix">
+                        <div class="c1">
+                            <img src="./img/contents3/mood1.png" alt="드라이브">
+                            <h4>드라이브</h4>
+                        </div>
+                        <div class="c2">
+                            <img src="./img/contents3/mood2.png" alt="런닝">
+                            <h4>런닝</h4>
+                        </div>
+                        <div class="c1">
+                            <img src="./img/contents3/mood3.png" alt="운동">
+                            <h4>운동</h4>
+                        </div>
+                        <div class="c2">
+                            <img src="./img/contents3/mood4.png" alt="카페">
+                            <h4>카페</h4>
+                        </div>
+                        <div class="c1">
+                            <img src="./img/contents3/mood5.png" alt="집중, 작업">
+                            <h4>집중/작업</h4>
+                        </div>
+                        <div class="c2">
+                            <img src="./img/contents3/mood6.png" alt="산책, 외출">
+                            <h4>산책/외출</h4>
+                        </div>
+                        <div class="c1">
+                            <img src="./img/contents3/mood7.png" alt="출근">
+                            <h4>출근</h4>
+                        </div>
+                        <div class="c2">
+                            <img src="./img/contents3/mood8.png" alt="퇴근">
+                            <h4>퇴근</h4>
+                        </div>
+                        <div class="c1">
+                            <img src="./img/contents3/mood9.png" alt="비오는날">
+                            <h4>비오는날</h4>
+                        </div>
+                        <div class="c2">
+                            <img src="./img/contents3/mood10.png" alt="여행">
+                            <h4>여행</h4>
+                        </div>
+                    </article>
+                </section>
+            </div>
+        </section>
+        <footer id="footer">
+            <div class="container">
+                <div class="row">
+                    <footer class="footer clearfix">
+                        <h2 class="f_logo"><a href="./index.html"><img src="./img/footerlogo.png" alt="하단로고이미지"></a>
+                        </h2>
+                        <div class="f_center">
+                            <menu class="f_nav">
+                                <ul>
+                                    <li><a href="#">이용약관</a></li>
+                                    <li><a href="#">개인정보처리방침</a></li>
+                                    <li><a href="#">이메일주소무단수집거부</a></li>
+                                    <li><a href="#">제휴문의</a></li>
+                                    <li><a href="#">고객센터</a></li>
+                                </ul>
+                            </menu>
+                            <p class="f_copy">
+                                COPYRIGHTⓒLOOP MUSIC CORP. ALL RIGHTS RESERVED.
+                            </p>
+                        </div>
+                        <div class="f_sns">
+                            <a href="https://x.com/" target="_blank"><i class="fa-brands fa-square-x-twitter"></i></a>
+                            <a href="https://www.instagram.com/" target="_blank"><i class="fa-brands fa-square-instagram"></i></a>
+                            <a href="https://www.youtube.com/" target="_blank"><i class="fa-brands fa-square-youtube"></i></a>
+                        </div>
+                    </footer>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script>
+        // nav
+        // m_nav
+        $(".m_nav").click(function () {
+            $(".nav").toggleClass("on");
+            $(".m_nav").toggleClass("on");
+            $(".search").toggleClass("on");
+        })
+        // top
+        $("#top button").click(function () {
+            $("html, body").stop().animate({ scrollTop: 0 }, 600);
+        });
+
+
+        // 검색창
+        function enterSearch() {
+            if (event.keyCode == 13) {
+                myFun();
+            }
+        }
+        function myFun() {
+            let x = document.getElementById("text").value;;
+            console.log(x)
+            window.open("https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query=" + x);
+        }
+
+        // resize
+        let winW;
+        winSize();
+        function winSize() {
+            winW = $(window).width();
+            $(".nav").removeClass("on");
+            $(".search").removeClass("on");
+            $(".m_nav").removeClass("on");
+        }
+        $(window).resize(function () {
+            winSize();
+        })
+
+        // contents1
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 2,
+            spaceBetween: 20,
+            loop: true,
+            lazy: false,
+            breakpoints: {
+                445: {
+                        slidesPerView: 2,
+                        spaceBetween: 20,
+                },
+                685: {
+                        slidesPerView: 3,
+                        spaceBetween: 30,
+                },
+                768: {
+                        slidesPerView: 3,
+                        spaceBetween: 20,
+                },
+                810: {
+                        slidesPerView: 3,
+                        spaceBetween: 30,
+                },
+                960: {
+                        slidesPerView: 4,
+                        spaceBetween: 15,
+                },
+                1205: {
+                    slidesPerView: 4,
+                    spaceBetween: 30,
+                },
+            },
+        });
+        document.querySelectorAll(".mySwiper .swiper-slide").forEach(function (slide) {
+            slide.addEventListener("mouseover", function () {
+                const video = this.querySelector("video");
+                if (video) video.play();
+            });
+            slide.addEventListener("mouseout", function () {
+                const video = this.querySelector("video");
+                if (video) {
+                    video.pause();
+                    video.currentTime = 0;
+                    video.load();
+                }
+            });
+        });
+
+         // footer
+        $(".f_nav ul li a").click(function (e) {
+            e.preventDefault();
+            alert("상업적 이용이 아닌 포트폴리오 용으로 제작되었습니다.");
+        });
+    </script>
+</body>
+
+</html>
